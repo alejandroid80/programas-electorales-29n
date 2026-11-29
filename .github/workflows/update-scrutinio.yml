@@ -1,0 +1,66 @@
+name: Actualizar el escrutinio
+
+# Recoge el escrutinio provisional oficial del 29N y regenera
+# data/escrutinio.json. Durante la jornada electoral se ejecuta cada
+# 15 minutos; también se puede lanzar a mano. Se añade una ejecución
+# puntual a las 20:45 hora de Madrid (19:45 UTC) del 29N.
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+    - cron: '45 19 29 11 *'
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: 'Regenerar aunque los datos no hayan cambiado'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-scrutinio
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Recoger el escrutinio
+        run: node scripts/update-scrutinio.mjs
+
+      - name: Validar los datos
+        run: node scripts/check-data.js
+
+      - name: Comprobar si han cambiado
+        id: diff
+        run: |
+          if git diff --quiet -- data/escrutinio.json data/escrutinio-nomenclator.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publicar
+        if: steps.diff.outputs.changed == 'true' || inputs.forzar == 'true'
+        run: |
+          git config user.name  "bot-escrutinio[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/escrutinio.json data/escrutinio-nomenclator.json
+          git commit -m "Actualiza el escrutinio ($(date -u +%Y-%m-%dT%H:%M:%SZ))" || echo "nada que confirmar"
+          git push
+
+      - name: Resumen
+        run: |
+          {
+            echo "### Escrutinio actualizado"
+            echo ""
+            node -e "const d=require('./data/escrutinio.json'); console.log('- Generado: ' + d.generado); console.log('- Escrutado: ' + (d.escrutinio?.porcMesasEscrutadas ?? '—') + '%'); console.log('- Envío: ' + (d.escrutinio?.envio ?? '—')); console.log('- Partidos: ' + (d.partidos?.length ?? 0));"
+          } >> "$GITHUB_STEP_SUMMARY"

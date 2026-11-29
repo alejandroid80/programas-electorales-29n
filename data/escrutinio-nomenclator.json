@@ -1,0 +1,566 @@
+{
+  "generado": "2026-11-29T19:35:31.028Z",
+  "fuente": "https://resultados.29neleccionesgenerales.com/backend-difu/nomenclator/getPartidosColorAgrup",
+  "partidos": {
+    "1": {
+      "codigo": "1",
+      "nombre": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+      "siglas": "PSOE",
+      "agrupacion": "1",
+      "color": "#e11318"
+    },
+    "2": {
+      "codigo": "2",
+      "nombre": "FRENTE OBRERO",
+      "siglas": "FO",
+      "agrupacion": "2",
+      "color": "#4d0c0f"
+    },
+    "3": {
+      "codigo": "3",
+      "nombre": "SE ACABÓ LA FIESTA",
+      "siglas": "SALF",
+      "agrupacion": "3",
+      "color": "#9D4F2A"
+    },
+    "4": {
+      "codigo": "4",
+      "nombre": "ADELANTE ANDALUCÍA",
+      "siglas": "ADELANTE ANDALUCÍA",
+      "agrupacion": "4",
+      "color": "#24C87F"
+    },
+    "5": {
+      "codigo": "5",
+      "nombre": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+      "siglas": "PACMA",
+      "agrupacion": "5",
+      "color": "#8DA000"
+    },
+    "6": {
+      "codigo": "6",
+      "nombre": "VOX",
+      "siglas": "VOX",
+      "agrupacion": "6",
+      "color": "#1EC118"
+    },
+    "7": {
+      "codigo": "7",
+      "nombre": "PARTIDO POPULAR",
+      "siglas": "PP",
+      "agrupacion": "7",
+      "color": "#0556a1"
+    },
+    "9": {
+      "codigo": "9",
+      "nombre": "POR UN MUNDO MAS JUSTO",
+      "siglas": "MUNDO+JUSTO",
+      "agrupacion": "9",
+      "color": "#F8CFAA"
+    },
+    "10": {
+      "codigo": "10",
+      "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACÍOS",
+      "siglas": "ESCAÑOS EN BLANCO",
+      "agrupacion": "10",
+      "color": "#694821"
+    },
+    "11": {
+      "codigo": "11",
+      "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA",
+      "siglas": "PCTE",
+      "agrupacion": "11",
+      "color": "#820505"
+    },
+    "12": {
+      "codigo": "12",
+      "nombre": "PODEMOS",
+      "siglas": "PODEMOS",
+      "agrupacion": "12",
+      "color": "#8A64E9"
+    },
+    "13": {
+      "codigo": "13",
+      "nombre": "FRENTE AMPLIO",
+      "siglas": "FA",
+      "agrupacion": "13",
+      "color": "#B8D856"
+    },
+    "14": {
+      "codigo": "14",
+      "nombre": "FRENTE AMPLIO ANDALUZ",
+      "siglas": "FA",
+      "agrupacion": "13",
+      "color": "#B8D856"
+    },
+    "15": {
+      "codigo": "15",
+      "nombre": "FALANGE ESPAÑOLA DE LAS J.O.N.S.",
+      "siglas": "FE de las JONS",
+      "agrupacion": "102",
+      "color": "#666633"
+    },
+    "16": {
+      "codigo": "16",
+      "nombre": "PARTIDO SOCIALISTA DE HUELVA",
+      "siglas": "PSOE",
+      "agrupacion": "1",
+      "color": "#e11318"
+    },
+    "17": {
+      "codigo": "17",
+      "nombre": "ALTERNATIVA MALAGUEÑA",
+      "siglas": "29",
+      "agrupacion": "17",
+      "color": "#13096a"
+    },
+    "20": {
+      "codigo": "20",
+      "nombre": "FEDERACION DE LOS INDEPENDIENTES DE ARAGON",
+      "siglas": "F.I.A.",
+      "agrupacion": "111",
+      "color": "#FE74FD"
+    },
+    "21": {
+      "codigo": "21",
+      "nombre": "TERUEL EXISTE",
+      "siglas": "TERUEL EXISTE",
+      "agrupacion": "21",
+      "color": "#01653F"
+    },
+    "22": {
+      "codigo": "22",
+      "nombre": "PARTIDO UNIONISTA ESTADO DE ESPAÑA",
+      "siglas": "PUEDE",
+      "agrupacion": "22",
+      "color": "#96E17F"
+    },
+    "23": {
+      "codigo": "23",
+      "nombre": "FRENTE AMPLIU POR ASTURIES",
+      "siglas": "FA",
+      "agrupacion": "13",
+      "color": "#B8D856"
+    },
+    "24": {
+      "codigo": "24",
+      "nombre": "PARTIDO SOCIALISTA DE LAS ISLAS BALEARES",
+      "siglas": "PSIB-PSOE",
+      "agrupacion": "1",
+      "color": "#e11318"
+    },
+    "25": {
+      "codigo": "25",
+      "nombre": "ARAMÉS-FRONT AMPLI",
+      "siglas": "ARAMÉS-EU-MS",
+      "agrupacion": "13",
+      "color": "#B8D856"
+    },
+    "26": {
+      "codigo": "26",
+      "nombre": "LIBERACIÓN CANARIA",
+      "siglas": "LIB",
+      "agrupacion": "26",
+      "color": "#00B050"
+    },
+    "27": {
+      "codigo": "27",
+      "nombre": "PARTIDO DRAGO CANARIAS",
+      "siglas": "D.R.G",
+      "agrupacion": "27",
+      "color": "#00465C"
+    },
+    "28": {
+      "codigo": "28",
+      "nombre": "COALICIÓN CANARIA-MUNICIPALISTAS PRIMERO CANARIAS",
+      "siglas": "CCa-1ºCAN",
+      "agrupacion": "28",
+      "color": "#E8C900"
+    },
+    "30": {
+      "codigo": "30",
+      "nombre": "UNIDAD DEL PUEBLO CANARIO UPC",
+      "siglas": "NC-BC, PODEMOS, IU, SUMAR",
+      "agrupacion": "30",
+      "color": "#B8D856"
+    },
+    "32": {
+      "codigo": "32",
+      "nombre": "PARTIDO COMUNISTA DEL PUEBLO CANARIO",
+      "siglas": "PCPC",
+      "agrupacion": "32",
+      "color": "#008100"
+    },
+    "34": {
+      "codigo": "34",
+      "nombre": "PARTIDO AUTÓNOMOS",
+      "siglas": "PARTIDO AUTÓNOMOS",
+      "agrupacion": "34",
+      "color": "#E2EFDA"
+    },
+    "36": {
+      "codigo": "36",
+      "nombre": "PARTIDO DEMÓCRATA SOCIAL JUBILADOS EUROPEOS",
+      "siglas": "P.D.S.J.E.",
+      "agrupacion": "36",
+      "color": "#3301AF"
+    },
+    "37": {
+      "codigo": "37",
+      "nombre": "PROYECTO ALANTRE",
+      "siglas": "P. ALANTRE",
+      "agrupacion": "37",
+      "color": "#990047"
+    },
+    "38": {
+      "codigo": "38",
+      "nombre": "PARTIDO REGIONALISTA DEL PAIS LEONES",
+      "siglas": "PREPAL",
+      "agrupacion": "38",
+      "color": "#B450A0"
+    },
+    "39": {
+      "codigo": "39",
+      "nombre": "SORIA ¡YA!",
+      "siglas": "SY",
+      "agrupacion": "39",
+      "color": "#b09481"
+    },
+    "40": {
+      "codigo": "40",
+      "nombre": "PARTIDO NACIONALISTA DE CASTILLA Y LEÓN - UNION REFORMISTA CIUDADANA",
+      "siglas": "PANCAL-URCI",
+      "agrupacion": "40",
+      "color": "#A00C8E"
+    },
+    "41": {
+      "codigo": "41",
+      "nombre": "PARTIT DELS SOCIALISTES DE CATALUNYA (PSC-PSOE)",
+      "siglas": "PSC",
+      "agrupacion": "1",
+      "color": "#e11318"
+    },
+    "42": {
+      "codigo": "42",
+      "nombre": "JUNTS PER CATALUNYA",
+      "siglas": "JxCat",
+      "agrupacion": "42",
+      "color": "#00C5B3"
+    },
+    "43": {
+      "codigo": "43",
+      "nombre": "ESQUERRA REPUBLICANA DE CATALUNYA",
+      "siglas": "ERC",
+      "agrupacion": "43",
+      "color": "#FF4D5A"
+    },
+    "44": {
+      "codigo": "44",
+      "nombre": "PARTIT COMUNISTA DELS TREBALLADORS DE CATALUNYA",
+      "siglas": "PCTC",
+      "agrupacion": "11",
+      "color": "#820505"
+    },
+    "45": {
+      "codigo": "45",
+      "nombre": "COMUNS-FRONT AMPLI",
+      "siglas": "COMUNS-FRONT AMPLI",
+      "agrupacion": "13",
+      "color": "#B8D856"
+    },
+    "46": {
+      "codigo": "46",
+      "nombre": "PARTIT POPULAR / PARTIDO POPULAR",
+      "siglas": "PP",
+      "agrupacion": "7",
+      "color": "#0556a1"
+    },
+    "47": {
+      "codigo": "47",
+      "nombre": "DEMOCRACIA PARA EL SIGLO 21",
+      "siglas": "D21",
+      "agrupacion": "47",
+      "color": "#FF9E00"
+    },
+    "48": {
+      "codigo": "48",
+      "nombre": "ALHORA",
+      "siglas": "ALHORA",
+      "agrupacion": "48",
+      "color": "#FF6D82"
+    },
+    "49": {
+      "codigo": "49",
+      "nombre": "PARTIT ANIMALISTA AMB EL MEDI AMBIENT",
+      "siglas": "PACMA",
+      "agrupacion": "5",
+      "color": "#8DA000"
+    },
+    "50": {
+      "codigo": "50",
+      "nombre": "CONVERGENTS",
+      "siglas": "CNV",
+      "agrupacion": "50",
+      "color": "#FFC000"
+    },
+    "51": {
+      "codigo": "51",
+      "nombre": "NUEVO EXTREMEÑISMO - ADELANTE EXTREMADURA",
+      "siglas": "NEX",
+      "agrupacion": "51",
+      "color": "#7AB4A5"
+    },
+    "54": {
+      "codigo": "54",
+      "nombre": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+      "siglas": "PSdeG-PSOE",
+      "agrupacion": "1",
+      "color": "#e11318"
+    },
+    "55": {
+      "codigo": "55",
+      "nombre": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+      "siglas": "PCTG",
+      "agrupacion": "11",
+      "color": "#820505"
+    },
+    "56": {
+      "codigo": "56",
+      "nombre": "BLOQUE NACIONALISTA GALEGO",
+      "siglas": "B.N.G.",
+      "agrupacion": "109",
+      "color": "#76b2e1"
+    },
+    "57": {
+      "codigo": "57",
+      "nombre": "FRENTE AMPLIO-FRONTE AMPLA",
+      "siglas": "FRENTE AMPLIO-FRONTE AMPLA",
+      "agrupacion": "13",
+      "color": "#B8D856"
+    },
+    "60": {
+      "codigo": "60",
+      "nombre": "PARTIDO HUMANISTA",
+      "siglas": "PH",
+      "agrupacion": "60",
+      "color": "#FAB482"
+    },
+    "61": {
+      "codigo": "61",
+      "nombre": "IUSTITIA EUROPA",
+      "siglas": "IE",
+      "agrupacion": "61",
+      "color": "#FADC00"
+    },
+    "64": {
+      "codigo": "64",
+      "nombre": "PARTIDO SOCIALISTA DE NAVARRA-PSOE",
+      "siglas": "PSN-PSOE",
+      "agrupacion": "1",
+      "color": "#e11318"
+    },
+    "65": {
+      "codigo": "65",
+      "nombre": "EGUZKILORE",
+      "siglas": "EGUZKILORE",
+      "agrupacion": "65",
+      "color": "#9E7601"
+    },
+    "66": {
+      "codigo": "66",
+      "nombre": "GEROA BAI",
+      "siglas": "GBAI",
+      "agrupacion": "66",
+      "color": "#FA8278"
+    },
+    "67": {
+      "codigo": "67",
+      "nombre": "UNIÓN DEL PUEBLO NAVARRO EN COALICIÓN CON EL PARTIDO POPULAR",
+      "siglas": "UPN-PP",
+      "agrupacion": "67",
+      "color": "#0556a1"
+    },
+    "68": {
+      "codigo": "68",
+      "nombre": "PARTIDO SOCIALISTA DE EUSKADI-EUSKADIKO EZKERRA (PSOE)",
+      "siglas": "PSE-EE (PSOE)",
+      "agrupacion": "1",
+      "color": "#e11318"
+    },
+    "69": {
+      "codigo": "69",
+      "nombre": "EUSKAL HERRIA BILDU",
+      "siglas": "EH Bildu",
+      "agrupacion": "133",
+      "color": "#8CB500"
+    },
+    "70": {
+      "codigo": "70",
+      "nombre": "EUZKO ALDERDI JELTZALEA-PARTIDO NACIONALISTA VASCO",
+      "siglas": "EAJ-PNV",
+      "agrupacion": "70",
+      "color": "#288a59"
+    },
+    "71": {
+      "codigo": "71",
+      "nombre": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI/EUSKADIKO LANGILEEN ALDERDI KOMUNISTA",
+      "siglas": "PCTE/ELAK",
+      "agrupacion": "11",
+      "color": "#820505"
+    },
+    "72": {
+      "codigo": "72",
+      "nombre": "FRENTE AMPLIO-FRONTE ZABALA",
+      "siglas": "FRENTE AMPLIO-FRONTE ZABALA",
+      "agrupacion": "13",
+      "color": "#B8D856"
+    },
+    "73": {
+      "codigo": "73",
+      "nombre": "FEMINISTAS AL CONGRESO",
+      "siglas": "PFAC",
+      "agrupacion": "73",
+      "color": "#0201FB"
+    },
+    "75": {
+      "codigo": "75",
+      "nombre": "TERCERA EDAD EN ACCIÓN",
+      "siglas": "3e",
+      "agrupacion": "75",
+      "color": "#6ECF68"
+    },
+    "77": {
+      "codigo": "77",
+      "nombre": "COMPROMÍS: FRONT VALENCIÀ",
+      "siglas": "COMPROMIS-EUPV-PODEM-ERPV",
+      "agrupacion": "77",
+      "color": "#F15722"
+    },
+    "78": {
+      "codigo": "78",
+      "nombre": "VALENCIA UNIDA",
+      "siglas": "VLC",
+      "agrupacion": "78",
+      "color": "#0CC6FB"
+    },
+    "80": {
+      "codigo": "80",
+      "nombre": "RENACER RENAIXER",
+      "siglas": "RRB",
+      "agrupacion": "80",
+      "color": "#EA7810"
+    },
+    "81": {
+      "codigo": "81",
+      "nombre": "AGENDA VALENCIANA",
+      "siglas": "AGENDA VALENCIANA",
+      "agrupacion": "81",
+      "color": "#FF0993"
+    },
+    "102": {
+      "codigo": "102",
+      "nombre": "FALANGE ESPAÑOLA DE LAS JONS",
+      "siglas": "FE de las JONS",
+      "agrupacion": "102",
+      "color": "#666633"
+    },
+    "104": {
+      "codigo": "104",
+      "nombre": "POR UN MUNDO MÁS JUSTO",
+      "siglas": "MUNDO+JUSTO",
+      "agrupacion": "9",
+      "color": "#F8CFAA"
+    },
+    "109": {
+      "codigo": "109",
+      "nombre": "BLOQUE NACIONALISTA GALEGO",
+      "siglas": "BNG",
+      "agrupacion": "109",
+      "color": "#76b2e1"
+    },
+    "111": {
+      "codigo": "111",
+      "nombre": "FEDERACION DE LOS INDEPENDIENTES DE ARAGON",
+      "siglas": "FIA",
+      "agrupacion": "111",
+      "color": "#FE74FD"
+    },
+    "130": {
+      "codigo": "130",
+      "nombre": "CHUNTA ARAGONESISTA-FRENTE AMPLIO ARAGÓN",
+      "siglas": "CHA-IU-MS-FRENTE AMPLIO",
+      "agrupacion": "13",
+      "color": "#B8D856"
+    },
+    "133": {
+      "codigo": "133",
+      "nombre": "EUSKAL HERRIA BILDU",
+      "siglas": "EH BILDU",
+      "agrupacion": "133",
+      "color": "#8CB500"
+    },
+    "137": {
+      "codigo": "137",
+      "nombre": "MUNICIPALISTAS PRIMERO CANARIAS-COALICIÓN CANARIA",
+      "siglas": "1.ºCAN-CCa",
+      "agrupacion": "28",
+      "color": "#E8C900"
+    },
+    "145": {
+      "codigo": "145",
+      "nombre": "POR UN MUNDO MAIS XUSTO",
+      "siglas": "MUNDO+JUSTO",
+      "agrupacion": "9",
+      "color": "#F8CFAA"
+    },
+    "148": {
+      "codigo": "148",
+      "nombre": "EUSKADIKO LANGILEEN ALDERDI KOMUNISTA/PARTIDO COMUNISTA DE LOS TRABAJADORES DE EUSKADI",
+      "siglas": "ELAK/PCTE",
+      "agrupacion": "11",
+      "color": "#820505"
+    },
+    "149": {
+      "codigo": "149",
+      "nombre": "SE ACABO LA FIESTA",
+      "siglas": "SALF",
+      "agrupacion": "3",
+      "color": "#9D4F2A"
+    },
+    "150": {
+      "codigo": "150",
+      "nombre": "ESCAÑOS EN BLANCO PARA DEJAR ESCAÑOS VACIOS",
+      "siglas": "ESCAÑOS EN BLANCO",
+      "agrupacion": "10",
+      "color": "#694821"
+    },
+    "152": {
+      "codigo": "152",
+      "nombre": "PODEMOS",
+      "siglas": "PAZ,CASA Y TRABAJO",
+      "agrupacion": "12",
+      "color": "#8A64E9"
+    },
+    "153": {
+      "codigo": "153",
+      "nombre": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+      "siglas": "ESCAÑOS EN BLANCO",
+      "agrupacion": "10",
+      "color": "#694821"
+    },
+    "154": {
+      "codigo": "154",
+      "nombre": "FRENTE AMPLIO - FRONTE AMPLA",
+      "siglas": "FRENTE AMPLIO - FRONTE AMPLA",
+      "agrupacion": "13",
+      "color": "#B8D856"
+    },
+    "155": {
+      "codigo": "155",
+      "nombre": "FRENTE OBRERO",
+      "siglas": "FRENTE OBRERO",
+      "agrupacion": "2",
+      "color": "#4d0c0f"
+    }
+  }
+}

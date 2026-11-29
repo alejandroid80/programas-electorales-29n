@@ -1,9 +1,10 @@
 /* ===================================================================
-   Cargador unico de los datos de las encuestas.
+   Cargador unico de los datos de las encuestas y del escrutinio.
 
-   Las dos secciones que los usan (la de intencion de voto y el
-   pactometro) comparten la misma peticion: se pide una vez y se
-   reutiliza. Si la peticion falla, cada seccion lo dice por su cuenta.
+   Las secciones que usan encuestas comparten la misma peticion: se pide
+   una vez y se reutiliza. Si la peticion falla, cada seccion lo dice por
+   su cuenta. El escrutinio es un dato oficial, no un sondeo, asi que no
+   le afecta la prohibicion de publicar encuestas de la LOREG.
    =================================================================== */
 (function () {
   'use strict';
@@ -30,6 +31,14 @@
           });
       }
       return promesa;
+    },
+
+    getEscrutinio: function () {
+      return fetch('data/escrutinio.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        });
     }
   };
 })();

@@ -423,6 +423,61 @@ if (!fs.existsSync(CAL)) {
   }
 }
 
+/* ------------------------------------------------------------------ *
+ * 10. Escrutinio oficial provisional (lo genera el bot)
+ * ------------------------------------------------------------------ */
+const ESCR = path.join(__dirname, '..', 'data', 'escrutinio.json');
+if (fs.existsSync(ESCR)) {
+  const E = JSON.parse(fs.readFileSync(ESCR, 'utf8'));
+  if (!E.generado) fail('escrutinio: falta la marca de tiempo "generado"');
+  if (!E.fuente || !E.fuente.url) fail('escrutinio: falta la fuente oficial');
+  if (!E.escrutinio || typeof E.escrutinio !== 'object') {
+    fail('escrutinio: falta el bloque "escrutinio"');
+  } else {
+    const es = E.escrutinio;
+    const camposNum = ['envio', 'mesasEscrutadas', 'porcMesasEscrutadas', 'votosTotales', 'votosValidos', 'votosBlancos', 'votosNulos', 'votosPartidos', 'abstencion', 'participacion'];
+    camposNum.forEach((k) => {
+      const v = es[k];
+      if (v != null && (typeof v !== 'number' || !Number.isFinite(v) || v < 0)) {
+        fail(`escrutinio: campo numerico invalido ${k} = ${v}`);
+      }
+    });
+    if (typeof es.porcMesasEscrutadas === 'number' && es.porcMesasEscrutadas > 100.001) {
+      fail(`escrutinio: porcentaje de mesas fuera de rango: ${es.porcMesasEscrutadas}`);
+    }
+    if (typeof es.participacion === 'number' && es.participacion > 100.001) {
+      fail(`escrutinio: participacion fuera de rango: ${es.participacion}`);
+    }
+  }
+  if (!Array.isArray(E.partidos)) {
+    fail('escrutinio: "partidos" debe ser un array');
+  } else {
+    const codigos = new Set();
+    let sumaEsc = 0;
+    E.partidos.forEach((p, i) => {
+      if (!p.codigo) fail(`escrutinio: partido ${i} sin codigo`);
+      if (p.codigo && codigos.has(p.codigo)) fail(`escrutinio: codigo de partido duplicado ${p.codigo}`);
+      if (p.codigo) codigos.add(p.codigo);
+      ['cargos', 'votos', 'porcentaje'].forEach((k) => {
+        const v = p[k];
+        if (typeof v !== 'number' || !Number.isFinite(v) || v < 0) {
+          fail(`escrutinio: ${k} invalido en ${p.codigo || i}: ${v}`);
+        }
+      });
+      if (typeof p.cargos === 'number') sumaEsc += p.cargos;
+      if (typeof p.porcentaje === 'number' && p.porcentaje > 100.001) {
+        fail(`escrutinio: porcentaje fuera de rango en ${p.codigo}: ${p.porcentaje}`);
+      }
+      if (p.webId && !ids.has(p.webId) && !(typeof CIS_EXTRA !== 'undefined' && CIS_EXTRA.some((x) => x.id === p.webId))) {
+        fail(`escrutinio: webId desconocido "${p.webId}" en ${p.codigo}`);
+      }
+    });
+    if (sumaEsc > 350) fail(`escrutinio: la suma de escanos es ${sumaEsc}, superior a 350`);
+  }
+} else {
+  console.warn('aviso: no existe data/escrutinio.json (el bot de escrutinio lo genera)');
+}
+
 /* ------------------------------------------------------------------ */
 function trunc(s) {
   const t = s.replace(/\s+/g, ' ').trim();

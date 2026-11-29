@@ -798,6 +798,13 @@ html[data-theme="dark"] .guia a.guia-destaque span { color: rgba(26,16,19,.8); }
   padding: 20px 22px; box-shadow: var(--shadow);
 }
 .pacto-instr { font-size: .84rem; color: var(--ink-3); margin: 0 0 14px; max-width: 60ch; }
+.pacto-estado { border: 1px solid var(--line); background: var(--bg-soft); border-radius: var(--radius-sm); padding: 10px 12px; margin-bottom: 12px; }
+.pacto-estado b { display: block; font-size: .8rem; color: var(--ink-1); margin-bottom: 2px; }
+.pacto-estado span { display: block; font-size: .76rem; color: var(--ink-3); line-height: 1.45; }
+.pacto-estado-live { border-color: rgba(20, 102, 61, .25); background: #edf5f0; }
+.pacto-estado-live b { color: #14663d; }
+html[data-theme="dark"] .pacto-estado-live { background: #16281e; border-color: rgba(143, 240, 184, .2); }
+html[data-theme="dark"] .pacto-estado-live b { color: #8ff0b8; }
 
 .pacto-chips { display: flex; flex-wrap: wrap; gap: 7px; }
 .pacto-chip {
