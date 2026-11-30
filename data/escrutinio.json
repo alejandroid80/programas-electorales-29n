@@ -847,5 +847,5 @@
       "porcentajeDef": 0
     }
   ],
-  "errorActualizacion": "HTTP 403 en https://resultados.29neleccionesgenerales.com/backend-difu/scope/data/getHome/2"
+  "errorActualizacion": "HTTP 403 en https://resultados.29neleccionesgenerales.com/backend-difu/nomenclator/getPartidosColorAgrup"
 }
